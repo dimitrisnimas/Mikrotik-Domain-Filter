@@ -2,7 +2,7 @@
   "name": "kubik-domain-filter",
   "version": "1.0.0",
   "private": true,
-  "description": "A small read-only NestJS API that generates MikroTik RouterOS v7 domain filtering rules.",
+  "description": "A small read-only NestJS API that generates MikroTik RouterOS 6.49.8 domain filtering rules.",
   "license": "MIT",
   "engines": {
     "node": ">=22.13.0"
