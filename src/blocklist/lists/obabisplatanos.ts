@@ -1,3 +1,5 @@
+import { EDPPI_DOMAINS } from './edppi';
+
 export const OBABISPLATANOS_BLOCKLIST = {
   netflix: [
     'netflix.com',
@@ -14,5 +16,5 @@ export const OBABISPLATANOS_BLOCKLIST = {
   twitch: ['twitch.tv'],
 
   youtube: [],
-  piracy: [],
+  piracy: EDPPI_DOMAINS,
 } as const satisfies Record<string, readonly string[]>;

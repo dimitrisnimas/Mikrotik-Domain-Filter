@@ -53,7 +53,7 @@ An unknown location returns `404 Not Found`.
 
 Edit [`src/blocklist/lists/obabisplatanos.ts`](src/blocklist/lists/obabisplatanos.ts). Keep domains grouped by service and add only reviewed service-owned domains. The API normalizes case, removes duplicates and sorts the combined output.
 
-Do not add shared CDN domains or guessed hostnames: blocking them may affect unrelated websites. The `youtube` and `piracy` groups are currently empty.
+Do not add shared CDN domains or guessed hostnames: blocking them may affect unrelated websites. The `youtube` group is currently empty. The `piracy` group uses the published [EDPPI block list](https://edppi.gr/decisions).
 
 To add a location:
 
